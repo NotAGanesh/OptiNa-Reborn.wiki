@@ -9,7 +9,7 @@ OptiNa Legacy 6<sup>th</sup> January 2024
 [👴Legacy Version](https://modrinth.com/modpack/optina-fabric)
 
 ### About the Creator
-> This modpack created by **NotAGanesh** and organized by Mods Developers
+> This modpack created by **@NotAGanesh** and organized by Mods Developers
 
 
 
