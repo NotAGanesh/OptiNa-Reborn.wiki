@@ -7,4 +7,20 @@
 
 ***
 
+<br>
+<div align="center">
+  <p align="center">
+    Simple and fast open-source OptiFine alternative for modern loaders based on OptiNa Reborn
+    <br />
+    <br />
+    <a href="https://github.com/NotAGanesh/OptiNa-Reborn/wiki">Explore the wiki</a>
+    ·
+    <a href="https://github.com/NotAGanesh/OptiNa-Reborn/issues">Report Bugs</a>
+  </p>
+
+  <center><a href="https://modrinth.com/modpack/optina-reborn"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/available/modrinth_vector.svg" alt="Available on Modrinth"></a></center>
+  <center><a href="https://github.com/NotAGanesh/OptiNa-Reborn"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/available/github_vector.svg" alt="Available on Github"></a></center>
+
+<br>
+</div>
 
