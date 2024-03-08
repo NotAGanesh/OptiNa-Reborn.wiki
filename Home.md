@@ -25,3 +25,5 @@
 </div>
 
 
+fun fact: [Minecraft Wiki is moved check out now!](https://minecraft.wiki/)
+
